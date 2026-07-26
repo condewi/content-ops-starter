@@ -1,5 +1,6 @@
 import { BackgroundImage } from './BackgroundImage';
 import { Badge } from './Badge';
+import { BitcoinIndicatorSection } from './BitcoinIndicatorSection';
 import { Button } from './Button';
 import { CarouselSection } from './CarouselSection';
 import { CheckboxFormControl } from './CheckboxFormControl';
@@ -46,6 +47,7 @@ import { Seo } from './Seo';
 export const allModels = {
     BackgroundImage,
     Badge,
+    BitcoinIndicatorSection,
     Button,
     CarouselSection,
     CheckboxFormControl,
