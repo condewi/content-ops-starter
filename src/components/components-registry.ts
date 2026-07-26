@@ -32,6 +32,7 @@ export function getComponent(key: string): ComponentType {
  */
 const components = {
     AutoCompletePosts: dynamic(() => import('./blocks/SearchBlock/AutoCompletePosts')),
+    BitcoinIndicatorSection: dynamic(() => import('./sections/BitcoinIndicatorSection')),
     CarouselSection: dynamic(() => import('./sections/CarouselSection')),
     CheckboxFormControl: dynamic(() => import('./blocks/FormBlock/CheckboxFormControl')),
     DividerSection: dynamic(() => import('./sections/DividerSection')),

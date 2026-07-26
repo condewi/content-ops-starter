@@ -39,6 +39,7 @@ export const PageLayout: Model = {
             items: {
                 type: 'model',
                 models: [
+                    'BitcoinIndicatorSection',
                     'CarouselSection',
                     'DividerSection',
                     'FeaturedItemsSection',
